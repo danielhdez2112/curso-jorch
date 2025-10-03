@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página con Imágenes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-top: 50px;
+        }
+        .galeria {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .galeria img {
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>Mi Galería con Python Server 🖼️</h1>
+    <p>Estas imágenes se cargan desde la carpeta <code>img</code>.</p>
+
+    <div class="galeria">
+        <img src="static/img/gato.jpg" alt="Un gato bonito">
+        <img src="static/img/perro.jpg" alt="Un perro feliz">
+    </div>
+</body>
+</html>
